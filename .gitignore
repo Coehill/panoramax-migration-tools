@@ -1,0 +1,29 @@
+cat > .gitignore <<'EOF'
+# Generated inventory and migration data
+*.csv
+*.json
+*.log
+sequences.txt
+migration_ready.txt
+camera_cache/
+
+# Credentials
+.env
+.env.*
+*.token
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+.coverage
+dist/
+build/
+*.egg-info/
+
+# Temporary files and backups
+*.bak
+*.tmp
+*~
+EOF
